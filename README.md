@@ -1,16 +1,15 @@
-## Hi there 👋
+# Rafi Ahammed Ullas — Computer Operator & CSE Student
 
-<!--
-**engrrafi866-cyber/engrrafi866-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Operator and B.Sc. CSE student at North Bengal International University (NBIU), Rajshahi, Bangladesh.
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Main site: https://rafi-portfolio-blush.vercel.app
+- Mirror: https://rafiahammed866.infinityfree.me
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/rafi-ahammed-ullas-ab794a434/
+- Behance: https://www.behance.net/rafi66
+- YouTube: https://www.youtube.com/@rs-866
+- Email: engrrafi866@gmail.com
